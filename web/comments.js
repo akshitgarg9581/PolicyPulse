@@ -3,15 +3,16 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/10.13.1/fireba
 import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.13.1/firebase-auth.js";
 import { getFirestore, collection, addDoc, serverTimestamp, query, where, getDocs } from "https://www.gstatic.com/firebasejs/10.13.1/firebase-firestore.js";
 
-// Reuse same config as login/auth.js
+// Firebase configuration - API keys should be in environment variables
+// For production, these should be loaded from environment variables
 const firebaseConfig = {
-  apiKey: "AIzaSyCGqXlnWT4Own3zgdr8fGTCsUvj-cGOEfE",
-  authDomain: "hackathon-38b7f.firebaseapp.com",
-  projectId: "hackathon-38b7f",
-  storageBucket: "hackathon-38b7f.firebasestorage.app",
-  messagingSenderId: "172628262527",
-  appId: "1:172628262527:web:726ca0fed7a6653418c94a",
-  measurementId: "G-JX2XBC96CD"
+  apiKey: process.env.FIREBASE_API_KEY || "your-firebase-api-key-here",
+  authDomain: process.env.FIREBASE_AUTH_DOMAIN || "your-project.firebaseapp.com",
+  projectId: process.env.FIREBASE_PROJECT_ID || "your-project-id",
+  storageBucket: process.env.FIREBASE_STORAGE_BUCKET || "your-project.appspot.com",
+  messagingSenderId: process.env.FIREBASE_MESSAGING_SENDER_ID || "your-sender-id",
+  appId: process.env.FIREBASE_APP_ID || "your-app-id",
+  measurementId: process.env.FIREBASE_MEASUREMENT_ID || "your-measurement-id"
 };
 
 const app = initializeApp(firebaseConfig);
