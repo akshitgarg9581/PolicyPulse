@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PolicyPulse - AI-Powered Policy Analysis Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- wordcloud2.js -->
+  <script src="https://cdn.jsdelivr.net/npm/wordcloud@1.1.2/src/wordcloud2.js"></script>
+  <!-- jsPDF for PDF export -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="branding">
+      <div class="logo">
+        <i class="fas fa-brain"></i>
+        <span class="brand-name">PolicyPulse</span>
+      </div>
+      <div class="tagline">AI-Powered Policy Analysis</div>
+    </div>
+    <div class="controls">
+      <div class="filter-group">
+        <label for="stakeholderFilter"><i class="fas fa-users"></i> Stakeholder:</label>
+        <select id="stakeholderFilter">
+          <option value="All Stakeholders">All Stakeholders</option>
+          <option value="Tech Startup">Tech Startup</option>
+          <option value="Small Businesses">Small Businesses</option>
+          <option value="Citizens">Citizens</option>
+          <option value="Corporate Law Firm">Corporate Law Firm</option>
+          <option value="Government Official">Government Official</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="urgencyFilter"><i class="fas fa-exclamation-triangle"></i> Urgency:</label>
+        <select id="urgencyFilter">
+          <option value="All Levels">All Levels</option>
+          <option value="high">High Urgency</option>
+          <option value="medium">Medium Urgency</option>
+          <option value="low">Low Urgency</option>
+        </select>
+      </div>
+      <div class="action-buttons">
+        <button id="aiInsightsBtn" class="btn-secondary">
+          <i class="fas fa-robot"></i> AI Insights
+        </button>
+        <button id="addCommentBtn" class="btn-secondary">
+          <i class="fas fa-plus"></i> Add Comment
+        </button>
+        <button id="runAnalysisBtn" class="btn-primary">
+          <i class="fas fa-play"></i> Run Analysis
+        </button>
+        <button id="exportCsvBtn" class="btn-secondary">
+          <i class="fas fa-download"></i> CSV
+        </button>
+        <button id="exportPdfBtn" class="btn-secondary">
+          <i class="fas fa-file-pdf"></i> PDF
+        </button>
+        <button id="logoutBtn" class="btn-secondary">
+          <i class="fas fa-sign-out-alt"></i> Logout
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Top 3 Hot Clauses -->
+    <section id="hot-clauses" class="hot-cards">
+      <!-- cards injected via JS -->
+    </section>
+
+    <!-- Dashboard main row -->
+  <section class="dashboard-main">
+    <!-- Left: Priority Worklist Table -->
+    <div class="left-panel">
+      <section class="table-section">
+        <h2>Priority Worklist Table</h2>
+        <div class="table-wrap">
+          <table id="worklistTable">
+            <thead>
+              <tr>
+                <th>Clause</th>
+                <th>Total Comments</th>
+                <th>Sentiment Breakdown</th>
+                <th>Key Concerns</th>
+                <th>Controversy Score 🔥</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <!-- Right: Sentiment & Word Cloud -->
+    <div class="right-panel">
+      <div class="panel">
+        <h3>Overall Sentiment Overview</h3>
+        <div class="chart-container">
+          <canvas id="sentimentChart"></canvas>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Global Word Cloud</h3>
+        <div id="wordcloud" class="wordcloud"></div>
+      </div>
+    </div>
+  </section>
+
+
+  </main>
+
+  <footer class="footer">
+    Built by <strong> Syntax Sorcerers.</strong>.
+  </footer>
+
+  <!-- Add Comment Modal -->
+  <div id="addCommentModal" class="modal" style="display:none">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3><i class="fas fa-comment-medical"></i> Add Comment</h3>
+        <button id="closeModalBtn" class="btn-secondary" style="padding:6px 10px"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="modal-body">
+        <div class="form-row">
+          <label>Stakeholder</label>
+          <select id="mcStakeholder">
+            <option value="Tech Startup">Tech Startup</option>
+            <option value="Small Businesses">Small Businesses</option>
+            <option value="Citizens">Citizens</option>
+            <option value="Corporate Law Firm">Corporate Law Firm</option>
+            <option value="Government Official">Government Official</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label>Clause / Provision</label>
+          <input id="mcProvision" placeholder="e.g., Section 12 or Clause 8.3" />
+        </div>
+        <div class="form-row">
+          <label>Comment</label>
+          <textarea id="mcText" rows="4" placeholder="Write your comment..."></textarea>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="submitCommentBtn" class="btn-primary"><i class="fas fa-paper-plane"></i> Submit</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="comments.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

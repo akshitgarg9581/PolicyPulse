@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Clause Details – PolicyPulse</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="branding">
+      <div class="logo">
+        <i class="fas fa-brain"></i>
+        <span class="brand-name">PolicyPulse</span>
+      </div>
+      <div class="tagline">AI-Powered Policy Analysis</div>
+    </div>
+    <button onclick="history.back()" class="btn-view">
+      <i class="fas fa-arrow-left"></i> Back to Dashboard
+    </button>
+  </header>
+
+  <main class="container">
+    <!-- Provision Summary -->
+    <section id="provision-summary" class="ai-insights-panel">
+      <div class="insights-header">
+        <h2 id="provision-title">Loading provision details...</h2>
+        <div class="urgency-badge" id="provision-urgency">Medium Urgency</div>
+      </div>
+      <div class="insights-content">
+        <div class="executive-summary">
+          <h3><i class="fas fa-chart-line"></i> Statistics</h3>
+          <div id="provision-stats">Loading statistics...</div>
+        </div>
+        <div class="government-priorities">
+          <h3><i class="fas fa-robot"></i> AI Recommendations</h3>
+          <div id="provision-recommendations">Loading recommendations...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comments Section -->
+    <section id="comments-section">
+      <h2><i class="fas fa-comments"></i> Individual Comments</h2>
+      <div id="comments-container" class="hot-cards">
+        <p class="placeholder">Loading comments…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Built by <strong>Syntax Sorcerers</strong>.
+  </footer>
+
+  <script src="clause-details.js"></script>
+</body>
+</html>

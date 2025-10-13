@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Signup/Login - PolicyPulse</title>
+  <link rel="stylesheet" href="auth.css"/>
+</head>
+<body>
+  <div class="container" id="container">
+    <!-- Sign Up -->
+    <div class="form-container sign-up-container">
+      <form id="signupForm">
+        <h1>Create Account</h1>
+        <input id="firstName" placeholder="First Name" required/>
+        <input id="lastName" placeholder="Last Name" required/>
+        <input id="phone" placeholder="Phone Number" required/>
+        <input id="profession" placeholder="Profession" required/>
+        <input id="email" type="email" placeholder="Email" required/>
+        <input id="password" type="password" placeholder="Password" required/>
+        <input id="confirmPassword" type="password" placeholder="Confirm Password" required/>
+        <button type="submit" class="btn-primary">Sign Up</button>
+      </form>
+    </div>
+
+    <!-- Sign In -->
+    <div class="form-container sign-in-container">
+      <form id="loginForm">
+        <h1>Login</h1>
+        <input id="loginEmail" type="email" placeholder="Email" required/>
+        <input id="loginPassword" type="password" placeholder="Password" required/>
+        <button type="submit" class="btn-primary">Login</button>
+      </form>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay-container">
+      <div class="overlay">
+        <div class="overlay-panel overlay-left">
+          <h1>    Welcome Back!</h1>
+          <p>           To keep connected, please login with your credentials</p>
+          <button class="ghost" id="toLogin">Login</button>
+        </div>
+        <div class="overlay-panel overlay-right">
+          <h1>Hello, Friend!</h1>
+          <p>Enter your details and start your journey with us</p>
+          <button class="ghost" id="toSignup">Sign Up</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase + Auth Logic -->
+  <script type="module" src="auth.js"></script>
+</body>
+</html>

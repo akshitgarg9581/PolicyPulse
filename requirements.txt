@@ -1,0 +1,8 @@
+pandas
+google-generativeai
+transformers
+torch
+python-dotenv
+flask
+flask-cors
+gunicorn
