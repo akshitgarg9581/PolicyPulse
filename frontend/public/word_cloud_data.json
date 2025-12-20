@@ -1,0 +1,73 @@
+{
+  "overall": {
+    "penalty": 7,
+    "compliance": 5,
+    "fiduciary": 4,
+    "data": 9,
+    "privacy": 4,
+    "startup": 3,
+    "regulation": 2,
+    "innovation": 2,
+    "security": 2,
+    "breach": 2
+  },
+  "by_clause": {
+    "Clause 4.1": {
+      "fiduciary": 2,
+      "compliance": 1,
+      "regulation": 1
+    },
+    "Section 12": {
+      "penalty": 2,
+      "startup": 1,
+      "innovation": 1
+    },
+    "Preamble": {
+      "data": 1,
+      "economy": 1,
+      "rights": 1
+    },
+    "Clause 8.3": {
+      "transfer": 1,
+      "data": 1,
+      "complexity": 1
+    },
+    "Section 18": {
+      "rights": 2,
+      "correction": 1,
+      "erasure": 1
+    },
+    "Clause 15": {
+      "breach": 1,
+      "notification": 1,
+      "security": 1
+    }
+  },
+  "by_stakeholder": {
+    "Corporate Law Firm": {
+      "fiduciary": 1,
+      "compliance": 1,
+      "burden": 1
+    },
+    "Tech Startup": {
+      "penalty": 1,
+      "innovation": 1,
+      "threat": 1
+    },
+    "Government Official": {
+      "economy": 1,
+      "rights": 1,
+      "foundation": 1
+    },
+    "Small Business Owner": {
+      "complexity": 1,
+      "transfer": 1,
+      "accounting": 1
+    },
+    "Citizen": {
+      "rights": 1,
+      "exemptions": 1,
+      "betrayal": 1
+    }
+  }
+}

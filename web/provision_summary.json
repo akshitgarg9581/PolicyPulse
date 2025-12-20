@@ -1,0 +1,425 @@
+{
+  "overall_ai_summary": {
+    "executive_summary": "The comprehensive analysis of all provisions reveals a need for balance between data protection and economic growth, with concerns over compliance burdens, regulatory complexity, and the impact on small businesses and startups. The government must prioritize creating a regulatory framework that is both robust and adaptable to the evolving digital landscape. Key areas of focus include simplifying compliance, enhancing transparency, and ensuring accountability.",
+    "top_5_government_priorities": [
+      "Priority 1: Establish a simplified and tiered compliance framework to reduce the regulatory burden on small businesses and startups, ensuring they can innovate without being stifled by overly complex data protection regulations.",
+      "Priority 2: Develop clear, accessible guidelines for cross-border data transfers, including a list of 'trusted nations' to facilitate easier data flows with key economic partners while maintaining an adequate level of protection.",
+      "Priority 3: Implement a balanced penalty structure that serves as a deterrent to non-compliance but does not disproportionately harm small businesses or startups, ensuring that the penalty framework is fair and considers the size and nature of the entity.",
+      "Priority 4: Enhance the consent framework to make it more user-friendly and effective, possibly through the development of standardized consent templates and mechanisms for easy withdrawal of consent, to empower individuals with greater control over their personal data.",
+      "Priority 5: Establish an independent and effective oversight mechanism for the Data Protection Board to ensure its accountability and transparency, including provisions for appeals against its decisions and regular audits of its activities."
+    ],
+    "urgency_assessment": "high",
+    "implementation_approach": "A phased implementation approach is recommended, starting with the most critical provisions and gradually introducing others to allow for adaptation and feedback. This should be accompanied by extensive stakeholder engagement, including workshops, training sessions, and public consultations to ensure that all parties are prepared for the changes and can provide input on the regulatory framework as it evolves."
+  },
+  "provision_analysis": [
+    {
+      "provision_number": "Clause 15",
+      "comment_volume": 12,
+      "negative_comments": 4,
+      "positive_comments": 2,
+      "neutral_comments": 6,
+      "negative_percentage": 33.33333333333333,
+      "positive_percentage": 16.666666666666664,
+      "neutral_percentage": 50.0,
+      "ai_recommendations": [
+        "Recommendation 1: Introduce a risk-based approach to breach notification to reduce the burden on small organizations",
+        "Recommendation 2: Develop a template for breach notification to simplify the process and reduce errors",
+        "Recommendation 3: Establish a central breach notification registry to improve transparency and accountability"
+      ],
+      "urgency_level": "medium",
+      "key_concerns": [
+        "Compliance burden",
+        "Notification complexity",
+        "Transparency"
+      ],
+      "ai_controversy_score": 7.2,
+      "final_controversy_score": 29.066666666666663
+    },
+    {
+      "provision_number": "Clause 4.1",
+      "comment_volume": 12,
+      "negative_comments": 4,
+      "positive_comments": 1,
+      "neutral_comments": 7,
+      "negative_percentage": 33.33333333333333,
+      "positive_percentage": 8.333333333333332,
+      "neutral_percentage": 58.333333333333336,
+      "ai_recommendations": [
+        "Recommendation 1: Introduce a tiered compliance system to reduce the burden on smaller data fiduciaries",
+        "Recommendation 2: Provide additional guidance and resources for significant data fiduciaries to ensure clarity on compliance requirements",
+        "Recommendation 3: Establish a regulatory sandbox to test and refine the definition of 'significant data fiduciary'"
+      ],
+      "urgency_level": "high",
+      "key_concerns": [
+        "Compliance burden",
+        "Competitive impact",
+        "Regulatory clarity"
+      ],
+      "ai_controversy_score": 8.2,
+      "final_controversy_score": 29.066666666666663
+    },
+    {
+      "provision_number": "Section 12",
+      "comment_volume": 19,
+      "negative_comments": 6,
+      "positive_comments": 4,
+      "neutral_comments": 9,
+      "negative_percentage": 31.57894736842105,
+      "positive_percentage": 21.052631578947366,
+      "neutral_percentage": 47.368421052631575,
+      "ai_recommendations": [
+        "Recommendation 1: Introduce a penalty framework with a graduated scale of fines to account for the size and type of organization",
+        "Recommendation 2: Provide clear guidelines on what constitutes a 'minor mistake' to reduce uncertainty and anxiety among startups",
+        "Recommendation 3: Establish an appeals process for organizations that feel they have been unfairly penalized"
+      ],
+      "urgency_level": "high",
+      "key_concerns": [
+        "Penalty severity",
+        "Startup impact",
+        "Regulatory fairness"
+      ],
+      "ai_controversy_score": 8.5,
+      "final_controversy_score": 29.063157894736843
+    },
+    {
+      "provision_number": "Section 30",
+      "comment_volume": 9,
+      "negative_comments": 3,
+      "positive_comments": 1,
+      "neutral_comments": 5,
+      "negative_percentage": 33.33333333333333,
+      "positive_percentage": 11.11111111111111,
+      "neutral_percentage": 55.55555555555556,
+      "ai_recommendations": [
+        "Recommendation 1: Review the exemptions in Section 30 to ensure they are fair, reasonable, and proportionate",
+        "Recommendation 2: Introduce a clear and transparent process for granting exemptions to reduce uncertainty and anxiety",
+        "Recommendation 3: Establish a review mechanism to ensure exemptions remain relevant and effective"
+      ],
+      "urgency_level": "medium",
+      "key_concerns": [
+        "Fairness",
+        "Transparency",
+        "Effectiveness"
+      ],
+      "ai_controversy_score": 7.5,
+      "final_controversy_score": 28.466666666666665
+    },
+    {
+      "provision_number": "Section 21",
+      "comment_volume": 15,
+      "negative_comments": 4,
+      "positive_comments": 3,
+      "neutral_comments": 8,
+      "negative_percentage": 26.666666666666668,
+      "positive_percentage": 20.0,
+      "neutral_percentage": 53.333333333333336,
+      "ai_recommendations": [
+        "Recommendation 1: Introduce a low-cost mediation service to handle complaints and reduce the burden on individuals",
+        "Recommendation 2: Develop a simple and accessible ombudsman process to handle complaints and improve accountability",
+        "Recommendation 3: Establish a stakeholder engagement process to ensure the dispute resolution process remains effective and relevant"
+      ],
+      "urgency_level": "medium",
+      "key_concerns": [
+        "Accessibility",
+        "Cost",
+        "Effectiveness"
+      ],
+      "ai_controversy_score": 6.8,
+      "final_controversy_score": 24.333333333333336
+    },
+    {
+      "provision_number": "Clause 8.3",
+      "comment_volume": 15,
+      "negative_comments": 4,
+      "positive_comments": 2,
+      "neutral_comments": 9,
+      "negative_percentage": 26.666666666666668,
+      "positive_percentage": 13.333333333333334,
+      "neutral_percentage": 60.0,
+      "ai_recommendations": [
+        "Recommendation 1: Develop a list of 'trusted nations' for data transfer to simplify compliance and reduce uncertainty",
+        "Recommendation 2: Introduce a streamlined process for small businesses to comply with cross-border data transfer rules",
+        "Recommendation 3: Establish a data transfer agreement template to facilitate compliance with Clause 8.3"
+      ],
+      "urgency_level": "medium",
+      "key_concerns": [
+        "Complexity",
+        "Compliance burden",
+        "International cooperation"
+      ],
+      "ai_controversy_score": 7.8,
+      "final_controversy_score": 24.333333333333336
+    },
+    {
+      "provision_number": "Clause 25",
+      "comment_volume": 13,
+      "negative_comments": 3,
+      "positive_comments": 2,
+      "neutral_comments": 8,
+      "negative_percentage": 23.076923076923077,
+      "positive_percentage": 15.384615384615385,
+      "neutral_percentage": 61.53846153846154,
+      "ai_recommendations": [
+        "Introduce tiered penalty structure with reduced fines for startups and SMEs",
+        "Provide simplified compliance templates and step-by-step implementation guides",
+        "Conduct sector-wise impact assessment before implementation"
+      ],
+      "urgency_level": "low",
+      "key_concerns": [
+        "excessive penalties",
+        "compliance complexity",
+        "business disruption"
+      ],
+      "ai_controversy_score": 3.1,
+      "final_controversy_score": 21.061538461538465
+    },
+    {
+      "provision_number": "Section 18",
+      "comment_volume": 20,
+      "negative_comments": 4,
+      "positive_comments": 5,
+      "neutral_comments": 11,
+      "negative_percentage": 20.0,
+      "positive_percentage": 25.0,
+      "neutral_percentage": 55.00000000000001,
+      "ai_recommendations": [
+        "Recommendation 1: Develop clear guidelines on the implementation of the 'right to be forgotten' to reduce litigation risks",
+        "Recommendation 2: Establish a process for individuals to request correction or erasure of their personal data",
+        "Recommendation 3: Introduce a dispute resolution mechanism to handle conflicts between the right to be forgotten and freedom of expression"
+      ],
+      "urgency_level": "medium",
+      "key_concerns": [
+        "Litigation risks",
+        "Implementation challenges",
+        "Balancing rights"
+      ],
+      "ai_controversy_score": 6.5,
+      "final_controversy_score": 20.0
+    },
+    {
+      "provision_number": "Section 6",
+      "comment_volume": 19,
+      "negative_comments": 2,
+      "positive_comments": 1,
+      "neutral_comments": 16,
+      "negative_percentage": 10.526315789473683,
+      "positive_percentage": 5.263157894736842,
+      "neutral_percentage": 84.21052631578947,
+      "ai_recommendations": [
+        "Recommendation 1: Develop clear guidelines on consent notices to reduce friction and improve user experience",
+        "Recommendation 2: Introduce a standardized consent framework to simplify compliance and reduce ambiguity",
+        "Recommendation 3: Establish a process for organizations to demonstrate compliance with the consent framework"
+      ],
+      "urgency_level": "low",
+      "key_concerns": [
+        "Consent complexity",
+        "User experience",
+        "Regulatory clarity"
+      ],
+      "ai_controversy_score": 5.1,
+      "final_controversy_score": 12.221052631578948
+    },
+    {
+      "provision_number": "Preamble",
+      "comment_volume": 13,
+      "negative_comments": 1,
+      "positive_comments": 4,
+      "neutral_comments": 8,
+      "negative_percentage": 7.6923076923076925,
+      "positive_percentage": 30.76923076923077,
+      "neutral_percentage": 61.53846153846154,
+      "ai_recommendations": [
+        "Recommendation 1: Conduct a comprehensive review of the Preamble to ensure it accurately reflects the goals and objectives of the act",
+        "Recommendation 2: Develop a clear and concise statement of the act's purpose and scope to guide interpretation and implementation",
+        "Recommendation 3: Establish a stakeholder engagement process to ensure the Preamble remains relevant and effective"
+      ],
+      "urgency_level": "low",
+      "key_concerns": [
+        "Ambiguity",
+        "Conflicting goals",
+        "Stakeholder engagement"
+      ],
+      "ai_controversy_score": 4.2,
+      "final_controversy_score": 8.753846153846155
+    },
+    {
+      "provision_number": "Section 15",
+      "comment_volume": 1,
+      "negative_comments": 0,
+      "positive_comments": 1,
+      "neutral_comments": 0,
+      "negative_percentage": 0.0,
+      "positive_percentage": 100.0,
+      "neutral_percentage": 0.0,
+      "ai_recommendations": [
+        "Monitor implementation impact and gather ongoing stakeholder feedback",
+        "Establish comprehensive monitoring and feedback mechanism",
+        "Establish comprehensive monitoring and feedback mechanism"
+      ],
+      "urgency_level": "low",
+      "key_concerns": [
+        "general implementation concerns"
+      ],
+      "ai_controversy_score": 0.1,
+      "final_controversy_score": 0.2
+    },
+    {
+      "provision_number": "Section 25",
+      "comment_volume": 1,
+      "negative_comments": 0,
+      "positive_comments": 0,
+      "neutral_comments": 1,
+      "negative_percentage": 0.0,
+      "positive_percentage": 0.0,
+      "neutral_percentage": 100.0,
+      "ai_recommendations": [
+        "Monitor implementation impact and gather ongoing stakeholder feedback",
+        "Establish comprehensive monitoring and feedback mechanism",
+        "Establish comprehensive monitoring and feedback mechanism"
+      ],
+      "urgency_level": "low",
+      "key_concerns": [
+        "general implementation concerns"
+      ],
+      "ai_controversy_score": 0.1,
+      "final_controversy_score": 0.2
+    }
+  ],
+  "stakeholder_insights": {
+    "Corporate Law Firm": {
+      "primary_concerns": [
+        "compliance burden",
+        "cybersecurity and transparency"
+      ],
+      "sentiment_tone": "neutral",
+      "influence_level": "high"
+    },
+    "Tech Startup": {
+      "primary_concerns": [
+        "penalty framework",
+        "innovation under strict regulations"
+      ],
+      "sentiment_tone": "negative",
+      "influence_level": "medium"
+    },
+    "Government Official": {
+      "primary_concerns": [
+        "data protection laws",
+        "global enforcement"
+      ],
+      "sentiment_tone": "positive",
+      "influence_level": "high"
+    },
+    "Small Business Owner": {
+      "primary_concerns": [
+        "complexity of regulations",
+        "cost of compliance"
+      ],
+      "sentiment_tone": "negative",
+      "influence_level": "low"
+    },
+    "Citizen": {
+      "primary_concerns": [
+        "data rights",
+        "government exemptions"
+      ],
+      "sentiment_tone": "neutral",
+      "influence_level": "medium"
+    }
+  },
+  "amendment_suggestions": {},
+  "word_cloud_data": {
+    "overall": {
+      "penalty": 7,
+      "compliance": 5,
+      "fiduciary": 4,
+      "data": 9,
+      "privacy": 4,
+      "startup": 3,
+      "regulation": 2,
+      "innovation": 2,
+      "security": 2,
+      "breach": 2
+    },
+    "by_clause": {
+      "Clause 4.1": {
+        "fiduciary": 2,
+        "compliance": 1,
+        "regulation": 1
+      },
+      "Section 12": {
+        "penalty": 2,
+        "startup": 1,
+        "innovation": 1
+      },
+      "Preamble": {
+        "data": 1,
+        "economy": 1,
+        "rights": 1
+      },
+      "Clause 8.3": {
+        "transfer": 1,
+        "data": 1,
+        "complexity": 1
+      },
+      "Section 18": {
+        "rights": 2,
+        "correction": 1,
+        "erasure": 1
+      },
+      "Clause 15": {
+        "breach": 1,
+        "notification": 1,
+        "security": 1
+      }
+    },
+    "by_stakeholder": {
+      "Corporate Law Firm": {
+        "fiduciary": 1,
+        "compliance": 1,
+        "burden": 1
+      },
+      "Tech Startup": {
+        "penalty": 1,
+        "innovation": 1,
+        "threat": 1
+      },
+      "Government Official": {
+        "economy": 1,
+        "rights": 1,
+        "foundation": 1
+      },
+      "Small Business Owner": {
+        "complexity": 1,
+        "transfer": 1,
+        "accounting": 1
+      },
+      "Citizen": {
+        "rights": 1,
+        "exemptions": 1,
+        "betrayal": 1
+      }
+    }
+  },
+  "executive_summary": {
+    "total_provisions": 12,
+    "total_comments": 149,
+    "overall_sentiment": {
+      "NEUTRAL": 88,
+      "NEGATIVE": 35,
+      "POSITIVE": 26
+    },
+    "most_controversial": [
+      "Clause 15",
+      "Clause 4.1",
+      "Section 12"
+    ],
+    "high_urgency_provisions": 2
+  },
+  "processing_metadata": {
+    "generated_at": "2025-12-19T23:37:59.518459",
+    "processing_time_seconds": 33.02,
+    "provisions_processed": 12,
+    "version": "PolicyPulse AI v3.0 - Smart AI Edition"
+  }
+}

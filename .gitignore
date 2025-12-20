@@ -117,13 +117,7 @@ node_modules/
 tmp/
 temp/
 
-# Generated data files (these will be generated when running the app)
-web/provision_summary.json
-web/individual_comments.json
-web/word_cloud_data.json
-frontend/public/provision_summary.json
-frontend/public/individual_comments.json
-frontend/public/word_cloud_data.json
+
 
 # API Keys and sensitive data
 *.key

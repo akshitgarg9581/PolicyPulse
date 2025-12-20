@@ -31,9 +31,9 @@ def groq_api_call(prompt, max_tokens=500, temperature=0.1):
     }
     
     payload = {
-        "model": "llama-3.3-70b-versatile",
+        "model": "llama-3.3-70b-versatile",  # Optimized for free tier reliability
         "messages": [{"role": "user", "content": prompt}],
-        "max_tokens": min(max_tokens, 600),
+        "max_tokens": min(max_tokens, 2000),  # Optimized for free tier
         "temperature": temperature,
         "response_format": {"type": "json_object"}
     }
@@ -298,7 +298,7 @@ Generate JSON response:
 
 Focus on actionable government decisions derived from thorough analysis of ALL provisions, not just individual clauses."""
         
-        response = groq_api_call(prompt, max_tokens=600)
+        response = groq_api_call(prompt, max_tokens=1500)
         if response:
             try:
                 cleaned_response = self._clean_json_response(response)
@@ -350,7 +350,7 @@ Return JSON with only meaningful policy words (ignore: the, and, is, not, this, 
 Focus on: policy terms, concerns, business impacts, rights, compliance issues.
 Ignore: common words, articles, pronouns, generic terms."""
         
-        response = groq_api_call(prompt, max_tokens=500)
+        response = groq_api_call(prompt, max_tokens=1200)
         if response:
             try:
                 cleaned_response = self._clean_json_response(response)
@@ -395,7 +395,7 @@ For each provision, return JSON with:
 
 Analyze ALL provisions in the data. Keep recommendations specific and actionable."""
         
-        response = groq_api_call(prompt, max_tokens=500)
+        response = groq_api_call(prompt, max_tokens=1200)
         if response:
             try:
                 cleaned_response = self._clean_json_response(response)
@@ -487,7 +487,7 @@ Return JSON:
 
 Analyze all stakeholder groups in the data."""
         
-        response = groq_api_call(prompt, max_tokens=600)
+        response = groq_api_call(prompt, max_tokens=1500)
         if response:
             try:
                 cleaned_response = self._clean_json_response(response)
